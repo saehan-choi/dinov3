@@ -1,0 +1,21 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="IKS_LM_AI.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="TCP_PORT" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">27000</Value>
+    </Setting>
+    <Setting Name="LineName" Type="System.String" Scope="User">
+      <Value Profile="(Default)">CVGL</Value>
+    </Setting>
+    <Setting Name="Path_LWM" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Z:\</Value>
+    </Setting>
+    <Setting Name="Skip_Image_Cnt_Head" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">4</Value>
+    </Setting>
+    <Setting Name="Skip_Image_Cnt_Tail" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">4</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

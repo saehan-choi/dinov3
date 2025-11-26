@@ -1,0 +1,66 @@
+# ============================
+# 기본 파이썬 관련
+# ============================
+build/
+dist/
+*.egg-info/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# ============================
+# Jupyter Notebook 체크포인트
+# ============================
+**/.ipynb_checkpoints
+**/.ipynb_checkpoints/**
+#**/notebooks/
+
+# ============================
+# IDE / Editor
+# ============================
+.vscode/
+.idea/
+
+# ============================
+# Shell & Temp
+# ============================
+*.sh
+*.swp
+
+# ============================
+# 데이터셋 (dataset 이름 포함된 모든 폴더/파일 제외)
+# ============================
+**/*dataset*/
+datasets/
+datasets_polygon/
+
+# ============================
+# 무거운 모델 파일 / weights
+# ============================
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+weights/
+yolov11/
+yolo*/            # YOLO 계열 자동 제외
+*.onnx
+*.bin
+
+
+# ============================
+# 기타 제외하고 싶은 파일들
+# ============================
+packages.txt
+packages_.txt
+test.py
+test.cs
+
+# DINOv3 pretrained weights (예방 차원)
+dinov3_vits16_pretrain_lvd1689m-08c60483.pth
+
+
+
+#####################
+ibakoreaSystem/segmentation/laser_segmentation/inference/inference_heatmap_by_plt.ipynb
+ibakoreaSystem/segmentation/laser_segmentation/inference/inference_heatmap_by_plt.ipynb
